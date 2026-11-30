@@ -1,6 +1,6 @@
 
 name = input("Enter Customer Name: ")
-mobile = input("Enter Mobile Number: ")
+
 product = input("Enter Product Name: ")
 
 days = int(input("Enter Days Since Delivery: "))
